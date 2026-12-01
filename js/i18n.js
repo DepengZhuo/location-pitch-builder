@@ -196,6 +196,8 @@ const enToZh = {
   'Restore Default List': '恢复默认文件',
   'Default compliance documents restored.': '已恢复默认合规文件列表。',
   'Workspace': '工作空间',
+  'WORKSPACE': '工作空间',
+  'ACTIVE PROJECT': '当前项目模块',
   'Dashboard': '工作台',
   'Location Assessment': '点位评估',
   'Site Partner Earnings': '点位方收益测算',

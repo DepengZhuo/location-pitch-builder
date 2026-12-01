@@ -248,6 +248,13 @@ function setPage(page) {
   currentPage = page;
   document.querySelectorAll('.page').forEach(section => section.classList.toggle('active', section.id === `page-${page}`));
   document.querySelectorAll('.nav-item').forEach(button => button.classList.toggle('active', button.dataset.page === page));
+  const activeProjectPages = ['scorer', 'roi', 'proposal', 'compliance'];
+  const newProjectButton = $('newProjectTop');
+  if (newProjectButton) {
+    const isActiveProjectPage = activeProjectPages.includes(page);
+    newProjectButton.disabled = isActiveProjectPage;
+    newProjectButton.setAttribute('aria-disabled', String(isActiveProjectPage));
+  }
   const names = {
     dashboard: 'Dashboard',
     scorer: 'Location Assessment',

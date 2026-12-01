@@ -14,14 +14,23 @@
       <a class="brand" href="#page-dashboard" data-goto="dashboard" aria-label="HAHA Vending Home">
         <span class="brand-text"><strong>HAHA VENDING</strong><small>LOCATION PITCH BUILDER</small></span>
       </a>
-      <div class="sidebar-label">Workspace</div>
-      <nav class="main-nav" aria-label="Main Navigation">
-        <button class="nav-item active" type="button" data-page="dashboard"><span class="nav-icon">▤</span> Dashboard</button>
-        <button class="nav-item" type="button" data-page="scorer"><span class="nav-icon">◉</span> Location Assessment</button>
-        <button class="nav-item" type="button" data-page="roi"><span class="nav-icon">$</span> Site Partner Earnings</button>
-        <button class="nav-item" type="button" data-page="proposal"><span class="nav-icon">≡</span> Business Proposal</button>
-        <button class="nav-item" type="button" data-page="compliance"><span class="nav-icon">⬡</span> Compliance Documents</button>
-        <button class="nav-item" type="button" data-page="projects"><span class="nav-icon">▨</span> My Projects</button>
+      <nav class="sidebar-nav" aria-label="Main Navigation">
+        <div class="nav-group">
+          <div class="sidebar-label">WORKSPACE</div>
+          <div class="main-nav">
+            <button class="nav-item active" type="button" data-page="dashboard"><span class="nav-icon">▤</span> Dashboard</button>
+            <button class="nav-item" type="button" data-page="projects"><span class="nav-icon">▨</span> My Projects</button>
+          </div>
+        </div>
+        <div class="nav-group">
+          <div class="sidebar-label">ACTIVE PROJECT</div>
+          <div class="main-nav">
+            <button class="nav-item" type="button" data-page="scorer"><span class="nav-icon">◉</span> Location Assessment</button>
+            <button class="nav-item" type="button" data-page="roi"><span class="nav-icon">$</span> Site Partner Earnings</button>
+            <button class="nav-item" type="button" data-page="proposal"><span class="nav-icon">≡</span> Business Proposal</button>
+            <button class="nav-item" type="button" data-page="compliance"><span class="nav-icon">⬡</span> Compliance Documents</button>
+          </div>
+        </div>
       </nav>
       <div class="sidebar-bottom">
         <div class="sidebar-note"><span class="status-dot"></span><div><strong>Local Workspace</strong><small>Data is saved in this browser</small></div></div>
@@ -35,7 +44,7 @@
         <div class="breadcrumb"><span>HAHA VENDING</span><b>/</b><strong id="breadcrumbCurrent">Dashboard</strong></div>
         <div class="topbar-actions">
           <span class="local-indicator"><i></i> Saved locally</span>
-          <button class="button button-dark button-small" id="newProjectTop" type="button">+ New Location Project</button>
+          <button class="button button-dark button-small" id="newProjectTop" type="button" aria-disabled="false">+ New Location Project</button>
           <button class="button button-outline button-small" id="languageToggle" type="button" aria-label="切换到中文">中文</button>
         </div>
       </header>
